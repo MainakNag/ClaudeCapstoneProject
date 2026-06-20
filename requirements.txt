@@ -1,0 +1,8 @@
+requests
+anthropic
+python-dotenv
+fastapi
+uvicorn
+streamlit
+chromadb
+pypdf
